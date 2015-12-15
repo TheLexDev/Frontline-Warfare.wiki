@@ -1,6 +1,6 @@
 Welcome to the Frontline-Warfare wiki!
 
-Roadmap:
+**Roadmap:**
 
 To Alpha [v0.1]:
 * _Zone and base game design_
