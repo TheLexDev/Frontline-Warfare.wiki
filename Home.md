@@ -2,7 +2,7 @@ Welcome to the Frontline-Warfare wiki!
 
 `Roadmap:`
 
-**To Alpha [v0.1]:**
+**To Pre-Alpha [v0.1]:**
 * _Zone and base game design_
 * _End the game after occupation enemie's base_
 * _Can buy weapons and vehicles_
